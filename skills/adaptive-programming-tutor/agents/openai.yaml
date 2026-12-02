@@ -1,0 +1,4 @@
+interface:
+  display_name: "编程学习导师"
+  short_description: "按学生当前基础逐题辅导编程，独立记录每门课程的证据与进度"
+  default_prompt: "用 $adaptive-programming-tutor 当我的编程老师，根据我的目标和这门课的基础开始。"
